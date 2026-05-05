@@ -1,0 +1,9 @@
+MyVirtualEnv/
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.ipynb
+temp_*.pdf
+chroma_db/ 
